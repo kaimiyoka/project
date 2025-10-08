@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Edit Item</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', Arial, sans-serif;
+            background: linear-gradient(135deg, #e0c3fc 0%, #8ec5fc 100%);
+            min-height: 100vh;
+        }
+        .navbar {
+            box-shadow: 0 2px 8px rgba(0,0,0,0.04);
+        }
+        .card {
+            border: none;
+            border-radius: 1.5rem;
+            background: rgba(255,255,255,0.95);
+            box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.18);
+            backdrop-filter: blur(4px);
+            transition: transform 0.2s;
+        }
+        .card:hover {
+            transform: translateY(-6px) scale(1.02);
+            box-shadow: 0 16px 40px 0 rgba(31, 38, 135, 0.22);
+        }
+        h2 {
+            font-weight: 700;
+            color: #5b21b6;
+            letter-spacing: 1px;
+            background: linear-gradient(90deg, #8ec5fc 0%, #e0c3fc 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+        .btn-warning {
+            background: linear-gradient(90deg, #f59e42 0%, #eab308 100%);
+            border: none;
+            color: #fff;
+            font-weight: 600;
+            letter-spacing: 0.5px;
+            box-shadow: 0 2px 8px rgba(99,102,241,0.12);
+            transition: background 0.2s, box-shadow 0.2s;
+        }
+        .btn-warning:hover {
+            background: linear-gradient(90deg, #eab308 0%, #f59e42 100%);
+            box-shadow: 0 4px 16px rgba(99,102,241,0.18);
+        }
+        .navbar .nav-link.active, .navbar .nav-link:focus {
+            background: linear-gradient(90deg, #2563eb 0%, #1e40af 100%);
+            border-radius: 0.5rem;
+            color: #fff !important;
+        }
+        .navbar .nav-link {
+            color: #e0e7ef !important;
+            font-weight: 500;
+            margin-left: 0.5em;
+            margin-right: 0.5em;
+            transition: color 0.2s;
+        }
+        .navbar .nav-link:hover {
+            color: #fff !important;
+        }
+        .shadow {
+            box-shadow: 0 4px 24px rgba(37,99,235,0.08);
+        }
+        .form-label {
+            font-weight: 600;
+            color: #7c3aed;
+        }
+        .form-control:focus {
+            border-color: #a21caf;
+            box-shadow: 0 0 0 0.2rem rgba(162,28,175,0.15);
+        }
+    </style>
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-primary mb-4">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="dashboard.php">Dashboard</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="dashboard.php">Dashboard</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="items.php">Items</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="Login_form.php">Logout</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+    <div class="container mt-5">
+        <div class="row justify-content-center">
+            <div class="col-md-6 col-lg-5">
+                <div class="card shadow p-5">
+                    <h2 class="mb-4 text-center">Edit Item</h2>
+                    <form action="#" method="post">
+                        <div class="mb-3">
+                            <label for="item_name" class="form-label">Item Name</label>
+                            <input type="text" class="form-control" id="item_name" name="item_name" required value="Sample Item">
+                        </div>
+                        <button type="submit" class="btn btn-warning w-100">Update Item</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
